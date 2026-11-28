@@ -5,7 +5,6 @@ Thanks for helping improve the Embedded Systems Workshop materials.
 ## Guidelines
 
 1. Keep content in the appropriate directory:
-   - `announcements/` for news and updates
    - `getting-started/` for setup instructions
    - `projects/` for project code and examples
    - `resources/` for reference material
