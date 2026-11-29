@@ -1,0 +1,2 @@
+- [STM32 Programming](https://youtube.com/playlist?list=PLtuqBdbsL-DvXMyzhGnODxjYmrH9v-PPY) — A series of tutorials focused on STM32 microcontroller programming and embedded firmware development.
+- [Mitch's Guide to STM32](https://youtube.com/playlist?list=PLNyfXcjhOAwO5HNTKpZPsqBhelLF2rWQx) — A beginner-friendly introduction to STM32 programming, STM32CubeIDE, hardware configuration, HAL drivers, and understanding automatically generated firmware code.
