@@ -12,6 +12,11 @@ volatile uint8_t RxFlag = 0;
 uint8_t LED_ON_MSG[]  = "LED: ON\r\n";
 uint8_t LED_OFF_MSG[] = "LED: OFF\r\n";
 
+void USART1_IRQHandler()
+{
+	HAL_UART_IRQHandler(&huart1);
+}
+
 void HAL_UART_RxCpltCallback(UART_HandleTypeDef *huart)
 {
     if (huart->Instance == USART1)
@@ -26,7 +31,7 @@ int main(void)
   SystemClock_Config();
   MX_GPIO_Init();
   MX_USART1_UART_Init();
-  
+
   HAL_UART_Receive_IT(&huart1, &RxData, 1);
 
   while (1)
